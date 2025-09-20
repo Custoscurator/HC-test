@@ -29,3 +29,6 @@ Run `npx serve .` (Node.js users) or `python -m http.server 8000` (Python users)
 ## Docsify Documentation
 
 To learn more about using Docsify, visit https://docsify.js.org.
+
+<a href="https://howlcon.neocities.org/" target="_blank" rel="noopener noreferrer"><img src="https://i.ibb.co/Y37Pvjp/Howl-Con-Website-Button-Border.gif" alt="HowlCon website button" border="0"></a>
+Image
